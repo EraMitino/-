@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>автосалон</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <meta name="description" content="AutoMarket - продажа автомобилей с гарантией. Более 500 авто в наличии. Кредит, trade-in, тест-драйв 24/7.">
+    <title>AutoMarket | Продажа автомобилей с гарантией</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <!-- Анимированный градиентный фон -->
+    <div class="animated-bg"></div>
+
+    <!-- Шапка сайта -->
+    <header class="header">
+        <div class="container">
+            <div class="header-wrapper">
+                <div class="logo">
+                    <i class="fas fa-car"></i>
+                    <span>Auto<span class="logo-accent">Market</span></span>
+                </div>
+                
+                <nav class="main-nav">
+                    <ul>
+                        <li><a href="#">Каталог <i class="fas fa-chevron-down"></i></a></li>
+                        <li><a href="#">С пробегом</a></li>
+                        <li><a href="#">Новые авто</a></li>
+                        <li><a href="#">Кредит и лизинг</a></li>
+                        <li><a href="#">Trade-in</a></li>
+                        <li><a href="#">Отзывы</a></li>
+                    </ul>
+                </nav>
+
+                <div class="header-actions">
+                    <a href="#" class="search-icon"><i class="fas fa-search"></i></a>
+                    <a href="#" class="favorite-icon"><i class="far fa-heart"></i></a>
+                    <a href="tel:+78001234567" class="phone-number">+7 (800) 123-45-67</a>
+                    <button class="btn btn-primary btn-small">Оставить заявку</button>
+                </div>
+
+                <div class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero секция с поиском -->
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>Автомобили с гарантией <span class="gradient-text">от собственника</span></h1>
+                    <p>Более 500 автомобилей в наличии. Полная юридическая проверка. Тест-драйв 24/7.</p>
+                    
+                    <div class="search-form">
+                        <div class="search-group">
+                            <select>
+                                <option>Марка</option>
+                                <option>Toyota</option>
+                                <option>BMW</option>
+                                <option>Mercedes-Benz</option>
+                                <option>Hyundai</option>
+                                <option>Kia</option>
+                                <option>Audi</option>
+                            </select>
+                        </div>
+                        <div class="search-group">
+                            <select>
+                                <option>Модель</option>
+                                <option>Camry</option>
+                                <option>X5</option>
+                                <option>E-Class</option>
+                                <option>Santa Fe</option>
+                                <option>Sportage</option>
+                            </select>
+                        </div>
+                        <div class="search-group">
+                            <input type="text" placeholder="Год от">
+                        </div>
+                        <div class="search-group">
+                            <input type="text" placeholder="Цена от">
+                        </div>
+                        <button class="btn btn-primary btn-large">Найти авто <i class="fas fa-arrow-right"></i></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Блок преимуществ -->
+        <section class="advantages">
+            <div class="container">
+                <div class="advantages-grid">
+                    <div class="advantage-card">
+                        <div class="advantage-icon"><i class="fas fa-shield-alt"></i></div>
+                        <h3>Юридическая проверка</h3>
+                        <p>Полная проверка истории автомобиля через ГИБДД и Автотеку</p>
+                    </div>
+                    <div class="advantage-card">
+                        <div class="advantage-icon"><i class="fas fa-tag"></i></div>
+                        <h3>Прозрачная цена</h3>
+                        <p>Без скрытых комиссий и дополнительных наценок</p>
+                    </div>
+                    <div class="advantage-card">
+                        <div class="advantage-icon"><i class="fas fa-road"></i></div>
+                        <h3>Тест-драйв 24/7</h3>
+                        <p>Прокатим в любое удобное для вас время</p>
+                    </div>
+                    <div class="advantage-card">
+                        <div class="advantage-icon"><i class="fas fa-wrench"></i></div>
+                        <h3>Гарантия 1 год</h3>
+                        <p>Бесплатное обслуживание в течение года</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Хиты продаж -->
+        <section class="featured-cars">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Хиты продаж</h2>
+                    <p>Самые популярные автомобили этого месяца</p>
+                </div>
+                <div class="cars-grid">
+                    <!-- Карточка 1 - BMW X5 -->
+                    <div class="car-card">
+                        <div class="car-image-wrapper">
+                            <img src="https://iili.io/BRCj3yx.md.jpg" alt="BMW X5 2024 черный металлик внедорожник" class="car-image">
+                            <div class="car-badge">Хит продаж</div>
+                            <div class="car-actions">
+                                <button class="car-fav"><i class="far fa-heart"></i></button>
+                                <button class="car-compare"><i class="fas fa-chart-line"></i></button>
+                            </div>
+                        </div>
+                        <div class="car-info">
+                            <h3>BMW X5 xDrive40i</h3>
+                            <div class="car-details">
+                                <span><i class="fas fa-calendar"></i> 2024</span>
+                                <span><i class="fas fa-tachometer-alt"></i> 15 000 км</span>
+                                <span><i class="fas fa-gas-pump"></i> Бензин</span>
+                                <span><i class="fas fa-cog"></i> Автомат</span>
+                            </div>
+                            <div class="car-price">5 990 000 ₽</div>
+                            <div class="car-buttons">
+                                <button class="btn btn-outline">Подробнее</button>
+                                <button class="btn btn-primary">Записаться</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Карточка 2 - Mercedes E300 -->
+                    <div class="car-card">
+                        <div class="car-image-wrapper">
+                            <img src="https://iili.io/BwRkiJe.jpg" alt="car-image">
+                            <div class="car-badge">Новинка</div>
+                            <div class="car-actions">
+                                <button class="car-fav"><i class="far fa-heart"></i></button>
+                                <button class="car-compare"><i class="fas fa-chart-line"></i></button>
+                            </div>
+                        </div>
+                        <div class="car-info">Mercedes-Benz E300 2024 серебристый седан бизнес класс" 
+                            <h3>Mercedes-Benz E300</h3>
+                            <div class="car-details">
+                                <span><i class="fas fa-calendar"></i> 2024</span>
+                                <span><i class="fas fa-tachometer-alt"></i> 5 000 км</span>
+                                <span><i class="fas fa-gas-pump"></i> Дизель</span>
+                                <span><i class="fas fa-cog"></i> Автомат</span>
+                            </div>
+                            <div class="car-price">7 490 000 ₽</div>
+                            <div class="car-buttons">
+                                <button class="btn btn-outline">Подробнее</button>
+                                <button class="btn btn-primary">Записаться</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Карточка 3 - Toyota Camry -->
+                    <div class="car-card">
+                        <div class="car-image-wrapper">
+                            <img src="https://iili.io/Bw5G8AB.jpg" alt="Toyota Camry 2023 белый седан" class="car-image">
+                            <div class="car-badge">Скидка 5%</div>
+                            <div class="car-actions">
+                                <button class="car-fav"><i class="far fa-heart"></i></button>
+                                <button class="car-compare"><i class="fas fa-chart-line"></i></button>
+                            </div>
+                        </div>
+                        <div class="car-info">
+                            <h3>Toyota Camry</h3>
+                            <div class="car-details">
+                                <span><i class="fas fa-calendar"></i> 2023</span>
+                                <span><i class="fas fa-tachometer-alt"></i> 25 000 км</span>
+                                <span><i class="fas fa-gas-pump"></i> Бензин</span>
+                                <span><i class="fas fa-cog"></i> Вариатор</span>
+                            </div>
+                            <div class="car-price">3 290 000 ₽</div>
+                            <div class="car-buttons">
+                                <button class="btn btn-outline">Подробнее</button>
+                                <button class="btn btn-primary">Записаться</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Карточка 4 - Hyundai Santa Fe -->
+                    <div class="car-card">
+                        <div class="car-image-wrapper">
+                            <img src="img/hyundai-santa-fe-2024.jpg" alt="Hyundai Santa Fe 2024 синий кроссовер" class="car-image">
+                            <div class="car-badge">Топ продаж</div>
+                            <div class="car-actions">
+                                <button class="car-fav"><i class="far fa-heart"></i></button>
+                                <button class="car-compare"><i class="fas fa-chart-line"></i></button>
+                            </div>
+                        </div>
+                        <div class="car-info">
+                            <h3>Hyundai Santa Fe</h3>
+                            <div class="car-details">
+                                <span><i class="fas fa-calendar"></i> 2024</span>
+                                <span><i class="fas fa-tachometer-alt"></i> 10 000 км</span>
+                                <span><i class="fas fa-gas-pump"></i> Дизель</span>
+                                <span><i class="fas fa-cog"></i> Автомат</span>
+                            </div>
+                            <div class="car-price">3 890 000 ₽</div>
+                            <div class="car-buttons">
+                                <button class="btn btn-outline">Подробнее</button>
+                                <button class="btn btn-primary">Записаться</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Категории автомобилей -->
+        <section class="categories">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Выберите свой стиль</h2>
+                    <p>Автомобили на любой вкус и бюджет</p>
+                </div>
+                <div class="categories-grid">
+                    <div class="category-card">
+                        <img src="img/category-suv.jpg" alt="Кроссоверы и внедорожники для бездорожья">
+                        <div class="category-overlay">
+                            <h3>Кроссоверы и внедорожники</h3>
+                            <p>от 2 500 000 ₽</p>
+                        </div>
+                    </div>
+                    <div class="category-card">
+                        <img src="img/category-sedan.jpg" alt="Седаны бизнес класса комфорт">
+                        <div class="category-overlay">
+                            <h3>Седаны</h3>
+                            <p>от 1 800 000 ₽</p>
+                        </div>
+                    </div>
+                    <div class="category-card">
+                        <img src="img/category-business.jpg" alt="Автомобили бизнес класса премиум">
+                        <div class="category-overlay">
+                            <h3>Бизнес-класс</h3>
+                            <p>от 4 500 000 ₽</p>
+                        </div>
+                    </div>
+                    <div class="category-card">
+                        <img src="img/category-family.jpg" alt="Семейные автомобили просторные">
+                        <div class="category-overlay">
+                            <h3>Семейные авто</h3>
+                            <p>от 2 200 000 ₽</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Trade-in блок -->
+        <section class="tradein">
+            <div class="container">
+                <div class="tradein-wrapper">
+                    <div class="tradein-content">
+                        <h2>Обменяйте свой авто <span class="gradient-text">по лучшей цене</span></h2>
+                        <p>Оставьте заявку и получите предварительную оценку вашего автомобиля за 15 минут</p>
+                        <ul class="tradein-list">
+                            <li><i class="fas fa-check-circle"></i> Любое состояние автомобиля</li>
+                            <li><i class="fas fa-check-circle"></i> Доплата до нового авто</li>
+                            <li><i class="fas fa-check-circle"></i> Оформление за 1 день</li>
+                            <li><i class="fas fa-check-circle"></i> Бесплатная эвакуация</li>
+                        </ul>
+                        <button class="btn btn-primary btn-large">Оценить авто <i class="fas fa-calculator"></i></button>
+                    </div>
+                    <div class="tradein-image">
+                        <img src="img/trade-in-car.jpg" alt="Автомобиль для трейд-ин обмена с ключами">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Отзывы клиентов -->
+        <section class="testimonials">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Нас рекомендуют</h2>
+                    <p>Что говорят наши клиенты</p>
+                </div>
+                <div class="testimonials-grid">
+                    <div class="testimonial-card">
+                        <div class="testimonial-avatar">
+                            <img src="img/avatar-anna.jpg" alt="Анна Смирнова довольный клиент">
+                        </div>
+                        <h4>Анна Смирнова</h4>
+                        <div class="testimonial-rating">★★★★★</div>
+                        <p>Купила BMW X5. Всё прошло быстро и прозрачно. Спасибо менеджеру Дмитрию за помощь в выборе! Машина в идеальном состоянии, гарантия работает.</p>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-avatar">
+                            <img src="img/avatar-dmitry.jpg" alt="Дмитрий Волков с новым авто">
+                        </div>
+                        <h4>Дмитрий Волков</h4>
+                        <div class="testimonial-rating">★★★★★</div>
+                        <p>Оформлял Trade-in. Старый авто оценили дороже, чем у конкурентов. Доплатил и уехал на новом Mercedes. Очень доволен сервисом!</p>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-avatar">
+                            <img src="img/avatar-elena.jpg" alt="Елена Морозова отзыв">
+                        </div>
+                        <h4>Елена Морозова</h4>
+                        <div class="testimonial-rating">★★★★★</div>
+                        <p>Отличный автосалон. Взяла Hyundai в кредит по акции 0%. Всё оформили за 2 часа. Рекомендую друзьям и знакомым!</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Подвал сайта -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="logo">
+                        <i class="fas fa-car"></i>
+                        <span>Auto<span class="logo-accent">Market</span></span>
+                    </div>
+                    <p>Продажа автомобилей с гарантией от 1 года. Более 10 лет на рынке России.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="ВКонтакте"><i class="fab fa-vk"></i></a>
+                        <a href="#" aria-label="Telegram"><i class="fab fa-telegram"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Контакты</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> г. Москва, ул. Автомобильная, 15</p>
+                    <p><i class="fas fa-phone"></i> +7 (800) 123-45-67</p>
+                    <p><i class="fas fa-envelope"></i> info@automarket.ru</p>
+                    <p><i class="fas fa-clock"></i> Ежедневно с 9:00 до 21:00</p>
+                </div>
+                <div class="footer-col">
+                    <h4>О компании</h4>
+                    <ul>
+                        <li><a href="#">Вакансии</a></li>
+                        <li><a href="#">Реквизиты</a></li>
+                        <li><a href="#">Политика конфиденциальности</a></li>
+                        <li><a href="#">Пользовательское соглашение</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Покупателям</h4>
+                    <ul>
+                        <li><a href="#">Кредит и лизинг</a></li>
+                        <li><a href="#">Страховка КАСКО/ОСАГО</a></li>
+                        <li><a href="#">Доставка по России</a></li>
+                        <li><a href="#">Возврат и обмен</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 AutoMarket. Все права защищены.</p>
+                <div class="payment-icons">
+                    <i class="fab fa-cc-visa"></i>
+                    <i class="fab fa-cc-mastercard"></i>
+                    <i class="fab fa-cc-mir"></i>
+                    <i class="fab fa-cc-apple-pay"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+    
+  </body>
+  
+</html>
